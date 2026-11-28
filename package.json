@@ -2,12 +2,14 @@
   "dependencies": {
     "d3": "^5.12.0",
     "d3-jetpack": "^2.0.20",
-    "hot-server": "^0.0.18",
     "indian-ocean": "^4.0.0",
     "open": "^7.0.0",
     "readline-sync": "^1.4.10",
     "spotify-web-api-node": "^5.0.2",
     "underscore": "^1.9.1"
+  },
+  "devDependencies": {
+    "hot-server": "^0.0.18"
   },
   "scripts": {
     "start": "npx hot-server & node bin/scrape-songs.js",
